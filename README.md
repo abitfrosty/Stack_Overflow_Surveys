@@ -9,19 +9,22 @@ https://insights.stackoverflow.com/survey
 For this research I've used data sets from the following years: 2017, 2018, 2019 and 2020.
 
 ## Table of Contents
-1. [Introduction](https://github.com/abitfrosty/Stack_Overflow_Surveys#introduction)
-2. [Objective](https://github.com/abitfrosty/Stack_Overflow_Surveys#objective)
-3. [Installations](https://github.com/abitfrosty/Stack_Overflow_Surveys#installations)
-4. [CRISP-DM](https://github.com/abitfrosty/Stack_Overflow_Surveys#crisp-dm-methodology-analysis)
-	1. [Business understanding](https://github.com/abitfrosty/Stack_Overflow_Surveys#1-business-understanding)
-	2. [Data understanding](https://github.com/abitfrosty/Stack_Overflow_Surveys#2-data-understanding)
-	3. [Data preparation](https://github.com/abitfrosty/Stack_Overflow_Surveys#3-data-preparation)
-	4. [Modeling](https://github.com/abitfrosty/Stack_Overflow_Surveys#4-modeling)
-	5. [Evaluation](https://github.com/abitfrosty/Stack_Overflow_Surveys#5-evaluation)
-	6. [Deployment](https://github.com/abitfrosty/Stack_Overflow_Surveys#6-deployment)
-5. [File Description](https://github.com/abitfrosty/Stack_Overflow_Surveys#file-description)
-6. [Results](https://github.com/abitfrosty/Stack_Overflow_Surveys#results)
-7. [Licensing, Authors, and Acknowledgements](https://github.com/abitfrosty/Stack_Overflow_Surveys#licensing-authors-acknowledgements)
+
+1. [Introduction](#introduction)
+2. [Objective](#objective)
+3. [Installations](#installations)
+4. [CRISP-DM](#crisp-dm-methodology-analysis-crisp-dm-stands-for-cross-industry-process-for-data-mining-the-crisp-dm-methodology-provides-a-structured-approach-to-planning-a-data-mining-project)
+    1. [Business understanding](#1-business-understanding)
+    2. [Data understanding](#2-data-understanding)
+    3. [Data preparation](#3-data-preparation)
+    4. [Modeling](#4-modeling)
+    5. [Evaluation](#5-evaluation)
+    6. [Deployment](#6-deployment)
+5. [File Description](#file-description)
+6. [Results](#results)
+7. [Methodological Retrospective & Errata](#methodological-retrospective--errata)
+8. [Licensing, Authors, and Acknowledgements](#licensing-authors-and-acknowledgements)
+
 
 ### Introduction
 I have analyzed annual developers surveys. Each row in the data provides information about the programmer. I've used the data to visualize salary and how they feel about it in terms of being overpaid or underpaid, job and career satisfaction of the developers that use different programming languages, compared popularity of different languages on an absolute and percentage scale.
@@ -188,16 +191,14 @@ All the assumptions and questions both were answered and visualized in the noteb
 
 The main findings of the code can be found at the post available here: https://abitfrosty.medium.com/what-is-satisfaction-for-a-programmer-aec644b29476
 
-
-
-## Methodological Retrospective & Errata
+### Methodological Retrospective & Errata (18.12.2026)
 
 Revisiting this analysis with fresh eyes highlighted a few important methodological caveats in how Stack Overflow's survey design evolved between 2017 and 2020:
-	Survey Scale Changes (2017–2020): Stack Overflow changed the satisfaction rating scale three times across these four surveys—from a 0–10 numerical scale (2017) to a 7-point Likert scale (2018), and finally to a 5-point Likert scale (2019–2020). Mapping the 2017 0–10 scores into 7 categories artificially inflated net satisfaction in 2017 (55%–77%) compared to 2018–2020 (34%–50%). The apparent "falling trend" in overall satisfaction between 2017 and 2018 is largely an artifact of this scale change rather than a real drop in developer sentiment, which remained relatively flat from 2018 through 2020.
-	Cross-Year Imputation Bias: CareerSatisfaction was imputed into missing JobSatisfaction rows for 2017–2019, whereas CareerSat was removed from the 2020 survey altogether. Because respondents generally rate career satisfaction higher than current job satisfaction, this created slight upward bias in the 2017–2019 figures relative to 2020.
-	Popularity vs. Satisfaction Interpretation: Within the <20% popularity tier in 2017 and 2018, the positive correlation (r ≈ 0.49 and r ≈ 0.60) actually indicated that moderately known niche languages scored higher than the most obscure ones—not that lower popularity uniformly equaled higher satisfaction. By 2019 and 2020, this correlation disappeared completely.
-	Schema & Text Alignment: In the documentation notes for HTML/CSS, the years were swapped in prose—Stack Overflow listed HTML and CSS separately in 2018 and combined them into HTML/CSS in 2019 and 2020 (which the analysis code handled properly by averaging 2018's HTML and CSS metrics).
 
+* **Survey Scale Changes (2017–2020):** Stack Overflow changed the satisfaction rating scale three times across these four surveys—from a **0–10 numerical scale** (2017) to a **7-point Likert scale** (2018), and finally to a **5-point Likert scale** (2019–2020). Mapping the 2017 0–10 scores into 7 categories artificially inflated net satisfaction in 2017 (55%–77%) compared to 2018–2020 (34%–50%). The apparent "falling trend" in overall satisfaction between 2017 and 2018 is largely an artifact of this scale change rather than a real drop in developer sentiment, which remained relatively flat from 2018 through 2020.
+* **Cross-Year Imputation Bias:** `CareerSatisfaction` was imputed into missing `JobSatisfaction` rows for 2017–2019, whereas `CareerSat` was removed from the 2020 survey altogether. Because respondents generally rate career satisfaction higher than current job satisfaction, this created slight upward bias in the 2017–2019 figures relative to 2020.
+* **Popularity vs. Satisfaction Interpretation:** Within the `<20%` popularity tier in 2017 and 2018, the positive correlation (`r ≈ 0.49` and `r ≈ 0.60`) actually indicated that *moderately* known niche languages scored higher than the *most* obscure ones—not that lower popularity uniformly equaled higher satisfaction. By 2019 and 2020, this correlation disappeared completely.
+* **Schema & Text Alignment:** In the documentation notes for `HTML/CSS`, the years were swapped in prose—Stack Overflow listed `HTML` and `CSS` separately in **2018** and combined them into `HTML/CSS` in **2019 and 2020** (which the analysis code handled properly by averaging 2018's `HTML` and `CSS` metrics).
 
 
 ### Licensing, Authors, Acknowledgements
