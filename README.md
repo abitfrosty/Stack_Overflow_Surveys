@@ -22,7 +22,7 @@ For this research I've used data sets from the following years: 2017, 2018, 2019
     6. [Deployment](#6-deployment)
 5. [File Description](#file-description)
 6. [Results](#results)
-7. [Methodological Retrospective & Errata](#methodological-retrospective--errata)
+7. [Methodological Retrospective & Errata (18.12.2026)](#methodological-retrospective--errata (18.12.2026))
 8. [Licensing, Authors, and Acknowledgements](#licensing-authors-and-acknowledgements)
 
 
@@ -201,5 +201,5 @@ Revisiting this analysis with fresh eyes highlighted a few important methodologi
 * **Schema & Text Alignment:** In the documentation notes for `HTML/CSS`, the years were swapped in prose—Stack Overflow listed `HTML` and `CSS` separately in **2018** and combined them into `HTML/CSS` in **2019 and 2020** (which the analysis code handled properly by averaging 2018's `HTML` and `CSS` metrics).
 
 
-### Licensing, Authors, Acknowledgements
+### Licensing, Authors, and Acknowledgements
 Must give credit to https://github.com/abitfrosty.
